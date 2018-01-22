@@ -1,4 +1,4 @@
-# PynamoDB_async
+# InPynamoDB
 This is asynchronous version of [PynamoDB](https://github.com/pynamodb/PynamoDB) using [asyncio](https://docs.python.org/3/library/asyncio.html).
 
 # Requirements
