@@ -1,5 +1,5 @@
 # Table Manipulation
-Main concept of implementing PynamoDB_async is the abstraction of PynamoDB working asynchronously.
+Main concept of implementing InPynamoDB is the abstraction of PynamoDB working asynchronously.
 So every table manipulation parts were implemented as same function/method signature with PynamoDB.
 
 # Methods
